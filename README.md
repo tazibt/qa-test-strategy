@@ -31,7 +31,4 @@ Plusieurs points sont appliqués dans mes autres dépôts :
 | [Generateur-Data](https://github.com/tazibt/Generateur-Data) | Données de test fictives et reproductibles, sans aucune donnée personnelle réelle |
 | [gatling-performance-tests](https://github.com/tazibt/gatling-performance-tests) | Modèles de charge ouvert / fermé, loi de Little, assertions de SLA en CI |
 
-## Vocabulaire
 
-J'utilise le vocabulaire ISTQB : base de test, condition de test, cas de test, critères d'entrée et de sortie,
-test de confirmation, test de régression.
